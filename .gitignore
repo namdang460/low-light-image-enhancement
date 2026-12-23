@@ -1,0 +1,22 @@
+# Moi truong Python
+venv/
+.venv/
+
+# File tam cua Python
+__pycache__/
+*.pyc
+
+# Du lieu anh goc
+data/LOL-v2/
+
+# Anh ket qua xu ly
+results/original/
+results/improved/
+results/final/
+
+# File cau hinh VS Code
+.vscode/
+
+# File he thong
+.DS_Store
+Thumbs.db
